@@ -2,7 +2,7 @@
 
 use sqlx::{
     postgres::{PgConnection, Postgres},
-    Connection, Database, TransactionManager,
+    Connection, Database,
 };
 use std::time::Duration;
 
@@ -11,7 +11,7 @@ use super::PostgresBackend;
 use crate::{
     any::{into_any_backend, AnyBackend},
     backend::{
-        db_utils::{init_keys, random_profile_name},
+        db_utils::{init_keys, random_profile_name, TransactionManager},
         Backend,
     },
     error::Error,
